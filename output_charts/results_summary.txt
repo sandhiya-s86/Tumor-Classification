@@ -1,0 +1,47 @@
+BREAST CANCER TUMOR CLASSIFICATION - RESULTS SUMMARY
+=======================================================
+
+Dataset: Wisconsin Breast Cancer Dataset
+Total Samples: 569 | Features: 30
+Training Set: 455 | Test Set: 114
+
+Model Accuracies:
+  1. Logistic Regression  : 98.25%
+  2. Random Forest        : 95.61%
+  3. Support Vector Machine: 98.25%
+
+Best Model: Logistic Regression (98.25%)
+
+
+Logistic Regression - Classification Report:
+              precision    recall  f1-score   support
+
+   Malignant       0.98      0.98      0.98        42
+      Benign       0.99      0.99      0.99        72
+
+    accuracy                           0.98       114
+   macro avg       0.98      0.98      0.98       114
+weighted avg       0.98      0.98      0.98       114
+
+Random Forest - Classification Report:
+              precision    recall  f1-score   support
+
+   Malignant       0.95      0.93      0.94        42
+      Benign       0.96      0.97      0.97        72
+
+    accuracy                           0.96       114
+   macro avg       0.96      0.95      0.95       114
+weighted avg       0.96      0.96      0.96       114
+
+SVM - Classification Report:
+              precision    recall  f1-score   support
+
+   Malignant       0.98      0.98      0.98        42
+      Benign       0.99      0.99      0.99        72
+
+    accuracy                           0.98       114
+   macro avg       0.98      0.98      0.98       114
+weighted avg       0.98      0.98      0.98       114
+
+
+Charts generated: 10 (see output_charts folder)
